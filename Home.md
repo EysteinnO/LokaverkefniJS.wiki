@@ -13,4 +13,4 @@ Síðan sýnir jarðskjálfta á Íslandi, auk þess er hægt að klikka á hver
 Grunnur er Bootstrap, verkefnið er svo plain að það þurfti ekkert að hafa síðuna eitthvað svaka flotta.
 
 **Hver væru næstu skref, ókláruð virkni, endurbætur osfrv.**
-Sliderinn náði ég ekki að klára, það virtist vera mun meiri vinna en ég taldi það vera.
+Sliderinn náði ég ekki að klára, það virtist vera mun meiri vinna en ég taldi það vera. Info gluggarnir lokast ekki þegar nýr opnast, eitthvað að gera með scope á infowindow objectinu.
