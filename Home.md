@@ -1,6 +1,8 @@
 Lokaverkefni
 Haustönn 2017
 
+Slóð: http://tsuts.tskoli.is/2t/0807932279/LokaverkefniJS/index.html
+
 **Höfundur**
 Eysteinn Orri Sigurðsson
 
